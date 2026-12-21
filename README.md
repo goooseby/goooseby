@@ -1,10 +1,10 @@
-<img src="./assets/flight.gif" width="100%" alt="goooseby · 一只系红围巾的像素鹅飞过日落时的珠江" />
+<img src="./assets/flight.gif" width="100%" alt="goooseby · 一只系红围巾的像素鹅在夕阳下的珠江上游水" />
 
 ### 嗨，我是 goooseby 👋
 
 我喜欢把每天会遇到的小麻烦写成软件。比如，一天在手机和电脑上到底花了多久？下课以后，能不能把满屏的课件整理成一份方便复习的 PDF？
 
-<a href="https://github.com/goooseby/tickmark-desktop"><img src="./assets/Tickmark.png" width="49%" alt="Tickmark · 跨设备屏幕时间统计" /></a> <a href="https://github.com/goooseby/keye-desktop"><img src="./assets/keye.png" width="49%" alt="课栈 · 课堂幻灯片阅读与整理" /></a>
+<a href="https://github.com/goooseby/tickmark-desktop"><img src="./assets/Tickmark.png" width="32%" alt="Tickmark · 跨设备屏幕时间统计" /></a>　<a href="https://github.com/goooseby/keye-desktop"><img src="./assets/keye.png" width="32%" alt="课栈 · 课堂幻灯片阅读与整理" /></a>
 
 **Tickmark**　[Windows ↗](https://github.com/goooseby/tickmark-desktop) · [Android ↗](https://github.com/goooseby/Tickmark-android)  
 在手机上回顾使用习惯，在桌面看多台设备的屏幕时间。桌面端用 Rust 和 Tauri 构建，数据优先保存在本地。
@@ -25,4 +25,4 @@
 
 <p align="center"><a href="https://github.com/goooseby?tab=repositories">浏览全部仓库 ↗</a>　·　<a href="https://github.com/goooseby?tab=stars">我的收藏 ↗</a></p>
 
-<img src="./assets/bye.gif" width="100%" alt="Thanks for flying by!" />
+<img src="./assets/bye.gif" width="100%" alt="Thanks for swimming by!" />
